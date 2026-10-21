@@ -55,7 +55,7 @@ etiquetas_nuevas = predict(modelo_knn, nuevos_pixeles);
 % VISUALIZACIÓN 3D (ESPACIO RGB)
 % ==========================================
 % Submuestreo para agilizar la renderización 3D
-salto = 10; 
+salto = 20; 
 X_plot = X(1:salto:end, :);
 idx_kmeans_plot = idx_kmeans(1:salto:end);
 idx_knn_plot = img_knn_num(1:salto:end);
