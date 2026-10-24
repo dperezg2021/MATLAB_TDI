@@ -36,7 +36,7 @@ title('Imagen Original');
 
 subplot(2, 2, 2);
 imshow(mask_color);
-title('1. Máscara por Color');
+title('1. Máscara');
 
 subplot(2, 2, 3);
 imshow(mask_segmented);
